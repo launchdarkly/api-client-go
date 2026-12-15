@@ -104,7 +104,7 @@ import (
 
 func main() {
 	projectKey := "projectKey_example" // string | The project key
-	filter := "filter_example" // string | A comma-separated list of filters. This endpoint only accepts filtering by `experimentKey`. The filter returns layers which include that experiment for the selected environment(s). For example: `filter=reservations.experimentKey contains expKey`. (optional)
+	filter := "filter_example" // string | A comma-separated list of filters. Supported fields: `query` (case-insensitive match against layer name or key; for example `filter=query equals \\ (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
@@ -134,7 +134,7 @@ Other parameters are passed through a pointer to a apiGetLayersRequest struct vi
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 
- **filter** | **string** | A comma-separated list of filters. This endpoint only accepts filtering by &#x60;experimentKey&#x60;. The filter returns layers which include that experiment for the selected environment(s). For example: &#x60;filter&#x3D;reservations.experimentKey contains expKey&#x60;. | 
+ **filter** | **string** | A comma-separated list of filters. Supported fields: &#x60;query&#x60; (case-insensitive match against layer name or key; for example &#x60;filter&#x3D;query equals \\ | 
 
 ### Return type
 

@@ -5,9 +5,9 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **EventName** | Pointer to **string** | The warehouse event column for the denominator. Required. | [optional] 
-**IsNumeric** | Pointer to **bool** | Whether the denominator aggregates a numeric value | [optional] 
+**IsNumeric** | Pointer to **bool** | Whether the denominator aggregates a numeric value. Required. | [optional] 
 **DataSource** | Pointer to [**MetricDataSourceRefRep**](MetricDataSourceRefRep.md) |  | [optional] 
-**UnitAggregationType** | Pointer to **string** | How individual unit values are aggregated. One of: average, sum, count_distinct | [optional] 
+**UnitAggregationType** | Pointer to **string** | How the denominator&#39;s events are aggregated per unit. One of: average, sum, count_distinct. Required. | [optional] 
 **UnitAggregationField** | Pointer to **string** | The warehouse column to use for counting distinct values. Required when the unitAggregationType is count_distinct. | [optional] 
 **ValueColumn** | Pointer to **string** | For a numeric denominator, the column holding the numeric value. Overrides the value column mapped on the denominator data source. | [optional] 
 **Filters** | Pointer to [**EventFilter**](EventFilter.md) |  | [optional] 

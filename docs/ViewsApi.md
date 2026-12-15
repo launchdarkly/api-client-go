@@ -355,7 +355,7 @@ func main() {
 	sort := "sort_example" // string | A sort to apply to the list of views. (optional)
 	limit := int32(56) // int32 | The number of views to return. (optional)
 	offset := int32(56) // int32 | Where to start in the list. Use this with pagination. For example, an offset of 10 skips the first ten items and then returns the next items in the list, up to the query `limit`. (optional)
-	filter := "filter_example" // string | A filter to apply to the list of views. Supports the following fields and operators: `name` (equals, notEquals, startsWith, contains, anyOf), `key` (equals, notEquals, startsWith, contains, anyOf), `tag` (equals, anyOf), `maintainerId` (equals, anyOf), `isPayloadView` (equals). (optional)
+	filter := "filter_example" // string | A filter to apply to the list of views. Supports the following fields and operators: `name` (equals, notEquals, startsWith, contains, anyOf), `key` (equals, notEquals, startsWith, contains, anyOf), `tag` (equals, anyOf), `maintainerId` (equals, anyOf), `createdBy` (equals, anyOf), `isPayloadView` (equals). `createdBy` is a member ID, or `me` for the authenticated member. Views created before this was recorded match their member maintainer. (optional)
 	expand := []string{"Expand_example"} // []string | A comma-separated list of fields to expand. (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -391,7 +391,7 @@ Name | Type | Description  | Notes
  **sort** | **string** | A sort to apply to the list of views. | 
  **limit** | **int32** | The number of views to return. | 
  **offset** | **int32** | Where to start in the list. Use this with pagination. For example, an offset of 10 skips the first ten items and then returns the next items in the list, up to the query &#x60;limit&#x60;. | 
- **filter** | **string** | A filter to apply to the list of views. Supports the following fields and operators: &#x60;name&#x60; (equals, notEquals, startsWith, contains, anyOf), &#x60;key&#x60; (equals, notEquals, startsWith, contains, anyOf), &#x60;tag&#x60; (equals, anyOf), &#x60;maintainerId&#x60; (equals, anyOf), &#x60;isPayloadView&#x60; (equals). | 
+ **filter** | **string** | A filter to apply to the list of views. Supports the following fields and operators: &#x60;name&#x60; (equals, notEquals, startsWith, contains, anyOf), &#x60;key&#x60; (equals, notEquals, startsWith, contains, anyOf), &#x60;tag&#x60; (equals, anyOf), &#x60;maintainerId&#x60; (equals, anyOf), &#x60;createdBy&#x60; (equals, anyOf), &#x60;isPayloadView&#x60; (equals). &#x60;createdBy&#x60; is a member ID, or &#x60;me&#x60; for the authenticated member. Views created before this was recorded match their member maintainer. | 
  **expand** | **[]string** | A comma-separated list of fields to expand. | 
 
 ### Return type
@@ -437,7 +437,7 @@ func main() {
 	sort := "sort_example" // string | A sort to apply to the list of views. (optional)
 	limit := int32(56) // int32 | The number of views to return. (optional)
 	offset := int32(56) // int32 | Where to start in the list. Use this with pagination. For example, an offset of 10 skips the first ten items and then returns the next items in the list, up to the query `limit`. (optional)
-	filter := "filter_example" // string | A filter to apply to the list of views. Supports the following fields and operators: `name` (equals, notEquals, startsWith, contains, anyOf), `key` (equals, notEquals, startsWith, contains, anyOf), `tag` (equals, anyOf), `maintainerId` (equals, anyOf), `isPayloadView` (equals). (optional)
+	filter := "filter_example" // string | A filter to apply to the list of views. Supports the following fields and operators: `name` (equals, notEquals, startsWith, contains, anyOf), `key` (equals, notEquals, startsWith, contains, anyOf), `tag` (equals, anyOf), `maintainerId` (equals, anyOf), `createdBy` (equals, anyOf), `isPayloadView` (equals). `createdBy` is a member ID, or `me` for the authenticated member. Views created before this was recorded match their member maintainer. (optional)
 	expand := []string{"Expand_example"} // []string | A comma-separated list of fields to expand. (optional)
 
 	configuration := openapiclient.NewConfiguration()
@@ -471,7 +471,7 @@ Name | Type | Description  | Notes
  **sort** | **string** | A sort to apply to the list of views. | 
  **limit** | **int32** | The number of views to return. | 
  **offset** | **int32** | Where to start in the list. Use this with pagination. For example, an offset of 10 skips the first ten items and then returns the next items in the list, up to the query &#x60;limit&#x60;. | 
- **filter** | **string** | A filter to apply to the list of views. Supports the following fields and operators: &#x60;name&#x60; (equals, notEquals, startsWith, contains, anyOf), &#x60;key&#x60; (equals, notEquals, startsWith, contains, anyOf), &#x60;tag&#x60; (equals, anyOf), &#x60;maintainerId&#x60; (equals, anyOf), &#x60;isPayloadView&#x60; (equals). | 
+ **filter** | **string** | A filter to apply to the list of views. Supports the following fields and operators: &#x60;name&#x60; (equals, notEquals, startsWith, contains, anyOf), &#x60;key&#x60; (equals, notEquals, startsWith, contains, anyOf), &#x60;tag&#x60; (equals, anyOf), &#x60;maintainerId&#x60; (equals, anyOf), &#x60;createdBy&#x60; (equals, anyOf), &#x60;isPayloadView&#x60; (equals). &#x60;createdBy&#x60; is a member ID, or &#x60;me&#x60; for the authenticated member. Views created before this was recorded match their member maintainer. | 
  **expand** | **[]string** | A comma-separated list of fields to expand. | 
 
 ### Return type

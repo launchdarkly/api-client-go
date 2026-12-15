@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 **RandomizationUnits** | Pointer to **[]string** | Deprecated, use &lt;code&gt;analysisUnits&lt;/code&gt; instead. | [optional] 
 **AnalysisUnits** | Pointer to **[]string** | An array of analysis units allowed for this metric. | [optional] 
 **MaintainerId** | Pointer to **string** | The ID of the member who maintains this metric | [optional] 
-**UnitAggregationType** | Pointer to **string** | The method by which multiple unit event values are aggregated | [optional] 
+**UnitAggregationType** | Pointer to **string** | How events are aggregated per unit. Required for ratio metrics; defaults to average for simple metrics. For either ratio term, set unitAggregationType and isNumeric to Count (sum, false), Count distinct (count_distinct, false; also requires unitAggregationField), Sum (sum, true), or Average (average, true). | [optional] 
 **AnalysisType** | Pointer to **string** | The method for analyzing metric events | [optional] 
 **PercentileValue** | Pointer to **int32** | The percentile for the analysis method. An integer denoting the target percentile between 0 and 100. Required when &lt;code&gt;analysisType&lt;/code&gt; is &lt;code&gt;percentile&lt;/code&gt;. | [optional] 
 **EventDefault** | Pointer to [**MetricEventDefaultRep**](MetricEventDefaultRep.md) |  | [optional] 

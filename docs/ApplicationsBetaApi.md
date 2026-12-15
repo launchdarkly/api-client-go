@@ -175,7 +175,7 @@ import (
 
 func main() {
 	applicationKey := "applicationKey_example" // string | The application key
-	expand := "expand_example" // string | A comma-separated list of properties that can reveal additional information in the response. Options: `flags`. (optional)
+	expand := "expand_example" // string | A comma-separated list of properties that can reveal additional information in the response. Options: `flags`, `views`. (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
@@ -205,7 +205,7 @@ Other parameters are passed through a pointer to a apiGetApplicationRequest stru
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 
- **expand** | **string** | A comma-separated list of properties that can reveal additional information in the response. Options: &#x60;flags&#x60;. | 
+ **expand** | **string** | A comma-separated list of properties that can reveal additional information in the response. Options: &#x60;flags&#x60;, &#x60;views&#x60;. | 
 
 ### Return type
 
@@ -328,7 +328,7 @@ func main() {
 	limit := int64(789) // int64 | The number of applications to return. Defaults to 10. (optional)
 	offset := int64(789) // int64 | Where to start in the list. Use this with pagination. For example, an offset of 10 skips the first ten items and then returns the next items in the list, up to the query `limit`. (optional)
 	sort := "sort_example" // string | Accepts sorting order and fields. Fields can be comma separated. Possible fields are `creationDate`, `name`. Examples: `sort=name` sort by names ascending, `sort=-name,creationDate` sort by names descending and creationDate ascending. (optional)
-	expand := "expand_example" // string | A comma-separated list of properties that can reveal additional information in the response. Options: `flags`. (optional)
+	expand := "expand_example" // string | A comma-separated list of properties that can reveal additional information in the response. Options: `flags`, `views`. (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
@@ -357,7 +357,7 @@ Name | Type | Description  | Notes
  **limit** | **int64** | The number of applications to return. Defaults to 10. | 
  **offset** | **int64** | Where to start in the list. Use this with pagination. For example, an offset of 10 skips the first ten items and then returns the next items in the list, up to the query &#x60;limit&#x60;. | 
  **sort** | **string** | Accepts sorting order and fields. Fields can be comma separated. Possible fields are &#x60;creationDate&#x60;, &#x60;name&#x60;. Examples: &#x60;sort&#x3D;name&#x60; sort by names ascending, &#x60;sort&#x3D;-name,creationDate&#x60; sort by names descending and creationDate ascending. | 
- **expand** | **string** | A comma-separated list of properties that can reveal additional information in the response. Options: &#x60;flags&#x60;. | 
+ **expand** | **string** | A comma-separated list of properties that can reveal additional information in the response. Options: &#x60;flags&#x60;, &#x60;views&#x60;. | 
 
 ### Return type
 

@@ -5,14 +5,17 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Kind** | **string** |  | 
-**VariationId** | **string** |  | 
-**RuleId** | Pointer to **string** | The targeting rule this adaptive trigger acts on. Required for updateRuleVariationOrRollout instructions. | [optional] 
+**VariationId** | **string** | The variation to serve. | 
+**RuleId** | Pointer to **string** | The targeting rule whose in-progress release is stopped. Set this when the target is a rule. Leave it out when fallthrough is true. | [optional] 
+**ReleaseId** | **string** | The automated release the trigger stops when it fires. Choose a release that is running on the trigger&#39;s flag and environment. | 
+**Fallthrough** | Pointer to **bool** | Whether stopAutomatedRelease targets the flag&#39;s default rule. Set this to true when the instruction does not include a ruleId. | [optional] 
+**FinalizationBehavior** | **string** | How stopAutomatedRelease finishes the release. The only accepted value is rollBackAllPhases. | 
 
 ## Methods
 
 ### NewAdaptiveTriggerInstruction
 
-`func NewAdaptiveTriggerInstruction(kind string, variationId string, ) *AdaptiveTriggerInstruction`
+`func NewAdaptiveTriggerInstruction(kind string, variationId string, releaseId string, finalizationBehavior string, ) *AdaptiveTriggerInstruction`
 
 NewAdaptiveTriggerInstruction instantiates a new AdaptiveTriggerInstruction object
 This constructor will assign default values to properties that have it defined,
@@ -91,6 +94,71 @@ SetRuleId sets RuleId field to given value.
 `func (o *AdaptiveTriggerInstruction) HasRuleId() bool`
 
 HasRuleId returns a boolean if a field has been set.
+
+### GetReleaseId
+
+`func (o *AdaptiveTriggerInstruction) GetReleaseId() string`
+
+GetReleaseId returns the ReleaseId field if non-nil, zero value otherwise.
+
+### GetReleaseIdOk
+
+`func (o *AdaptiveTriggerInstruction) GetReleaseIdOk() (*string, bool)`
+
+GetReleaseIdOk returns a tuple with the ReleaseId field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetReleaseId
+
+`func (o *AdaptiveTriggerInstruction) SetReleaseId(v string)`
+
+SetReleaseId sets ReleaseId field to given value.
+
+
+### GetFallthrough
+
+`func (o *AdaptiveTriggerInstruction) GetFallthrough() bool`
+
+GetFallthrough returns the Fallthrough field if non-nil, zero value otherwise.
+
+### GetFallthroughOk
+
+`func (o *AdaptiveTriggerInstruction) GetFallthroughOk() (*bool, bool)`
+
+GetFallthroughOk returns a tuple with the Fallthrough field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFallthrough
+
+`func (o *AdaptiveTriggerInstruction) SetFallthrough(v bool)`
+
+SetFallthrough sets Fallthrough field to given value.
+
+### HasFallthrough
+
+`func (o *AdaptiveTriggerInstruction) HasFallthrough() bool`
+
+HasFallthrough returns a boolean if a field has been set.
+
+### GetFinalizationBehavior
+
+`func (o *AdaptiveTriggerInstruction) GetFinalizationBehavior() string`
+
+GetFinalizationBehavior returns the FinalizationBehavior field if non-nil, zero value otherwise.
+
+### GetFinalizationBehaviorOk
+
+`func (o *AdaptiveTriggerInstruction) GetFinalizationBehaviorOk() (*string, bool)`
+
+GetFinalizationBehaviorOk returns a tuple with the FinalizationBehavior field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFinalizationBehavior
+
+`func (o *AdaptiveTriggerInstruction) SetFinalizationBehavior(v string)`
+
+SetFinalizationBehavior sets FinalizationBehavior field to given value.
+
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

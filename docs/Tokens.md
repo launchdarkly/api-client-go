@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Items** | Pointer to [**[]Token**](Token.md) | An array of access tokens | [optional] 
 **Links** | Pointer to [**map[string]Link**](Link.md) |  | [optional] 
-**TotalCount** | Pointer to **int32** | The number of access tokens returned | [optional] 
+**TotalCount** | Pointer to **int32** | The number of access tokens that match the request, before limit and offset are applied | [optional] 
 
 ## Methods
 

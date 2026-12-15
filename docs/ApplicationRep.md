@@ -5,6 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Flags** | Pointer to [**ApplicationFlagCollectionRep**](ApplicationFlagCollectionRep.md) |  | [optional] 
+**Views** | Pointer to [**ApplicationViewCollectionRep**](ApplicationViewCollectionRep.md) |  | [optional] 
 **Access** | Pointer to [**Access**](Access.md) |  | [optional] 
 **Links** | Pointer to [**map[string]Link**](Link.md) | The location and content type of related resources | [optional] 
 **Version** | Pointer to **int32** | Version of the application | [optional] 
@@ -59,6 +60,31 @@ SetFlags sets Flags field to given value.
 `func (o *ApplicationRep) HasFlags() bool`
 
 HasFlags returns a boolean if a field has been set.
+
+### GetViews
+
+`func (o *ApplicationRep) GetViews() ApplicationViewCollectionRep`
+
+GetViews returns the Views field if non-nil, zero value otherwise.
+
+### GetViewsOk
+
+`func (o *ApplicationRep) GetViewsOk() (*ApplicationViewCollectionRep, bool)`
+
+GetViewsOk returns a tuple with the Views field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetViews
+
+`func (o *ApplicationRep) SetViews(v ApplicationViewCollectionRep)`
+
+SetViews sets Views field to given value.
+
+### HasViews
+
+`func (o *ApplicationRep) HasViews() bool`
+
+HasViews returns a boolean if a field has been set.
 
 ### GetAccess
 

@@ -346,7 +346,7 @@ import (
 func main() {
 	projectKey := "projectKey_example" // string | 
 	environmentKey := "environmentKey_example" // string | 
-	createAdaptiveTriggerRequest := *openapiclient.NewCreateAdaptiveTriggerRequest("Name_example", openapiclient.AdaptiveTriggerResourceKind("flag"), "ResourceKey_example", *openapiclient.NewObservabilityAlertSource("Type_example", int32(123)), *openapiclient.NewAdaptiveTriggerTask([]openapiclient.AdaptiveTriggerInstruction{*openapiclient.NewAdaptiveTriggerInstruction("Kind_example", "VariationId_example")})) // CreateAdaptiveTriggerRequest | 
+	createAdaptiveTriggerRequest := *openapiclient.NewCreateAdaptiveTriggerRequest("Name_example", openapiclient.AdaptiveTriggerResourceKind("flag"), "ResourceKey_example", *openapiclient.NewObservabilityAlertSource("Type_example", int32(123)), *openapiclient.NewAdaptiveTriggerTask([]openapiclient.AdaptiveTriggerInstruction{openapiclient.AdaptiveTriggerInstruction{StopAutomatedReleaseAdaptiveTriggerInstruction: openapiclient.NewStopAutomatedReleaseAdaptiveTriggerInstruction("Kind_example", "ReleaseId_example", "FinalizationBehavior_example")}})) // CreateAdaptiveTriggerRequest | 
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)

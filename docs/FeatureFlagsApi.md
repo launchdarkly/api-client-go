@@ -651,7 +651,7 @@ func main() {
 	filter := "filter_example" // string | A comma-separated list of filters. Each filter is of the form field:value. Read the endpoint description for a full list of available filter fields. (optional)
 	sort := "sort_example" // string | A comma-separated list of fields to sort by. Fields prefixed by a dash ( - ) sort in descending order. Read the endpoint description for a full list of available sort fields. (optional)
 	compare := true // bool | Deprecated, unavailable in API version `20240415`. A boolean to filter results by only flags that have differences between environments. (optional)
-	expand := "expand_example" // string | A comma-separated list of fields to expand in the response. Supported fields are explained above. (optional)
+	expand := "expand_example" // string | A comma-separated list of fields to expand in the response. Supported fields are `archiveChecks`, `codeReferences`, `evaluation`, and `migrationSettings`. Include `archiveChecks` to return the `stale` object, with `readyToArchive` and `readyForCodeRemoval`, for each flag. Without it, `stale` is not returned. (optional)
 
 	configuration := openapiclient.NewConfiguration()
 	apiClient := openapiclient.NewAPIClient(configuration)
@@ -690,7 +690,7 @@ Name | Type | Description  | Notes
  **filter** | **string** | A comma-separated list of filters. Each filter is of the form field:value. Read the endpoint description for a full list of available filter fields. | 
  **sort** | **string** | A comma-separated list of fields to sort by. Fields prefixed by a dash ( - ) sort in descending order. Read the endpoint description for a full list of available sort fields. | 
  **compare** | **bool** | Deprecated, unavailable in API version &#x60;20240415&#x60;. A boolean to filter results by only flags that have differences between environments. | 
- **expand** | **string** | A comma-separated list of fields to expand in the response. Supported fields are explained above. | 
+ **expand** | **string** | A comma-separated list of fields to expand in the response. Supported fields are &#x60;archiveChecks&#x60;, &#x60;codeReferences&#x60;, &#x60;evaluation&#x60;, and &#x60;migrationSettings&#x60;. Include &#x60;archiveChecks&#x60; to return the &#x60;stale&#x60; object, with &#x60;readyToArchive&#x60; and &#x60;readyForCodeRemoval&#x60;, for each flag. Without it, &#x60;stale&#x60; is not returned. | 
 
 ### Return type
 

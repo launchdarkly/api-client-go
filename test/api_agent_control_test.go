@@ -901,4 +901,20 @@ func Test_ldapi_AgentControlApiService(t *testing.T) {
 
 	})
 
+	t.Run("Test AgentControlApiService PublicExportEvaluationRunResults", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var projKey string
+		var evaluationId string
+		var runId string
+
+		resp, httpRes, err := apiClient.AgentControlApi.PublicExportEvaluationRunResults(context.Background(), projKey, evaluationId, runId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 }

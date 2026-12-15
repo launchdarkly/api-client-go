@@ -28,6 +28,7 @@ Name | Type | Description | Notes
 **RoleAttributes** | Pointer to **map[string][]string** |  | [optional] 
 **MfaEnforced** | Pointer to **bool** |  | [optional] 
 **MfaGracePeriodExpiresAt** | Pointer to **int64** |  | [optional] 
+**MfaGracePeriodPending** | Pointer to **bool** | True when multi-factor authentication (MFA) is required for the member, the member has not enrolled, and their grace period has not started. Omitted otherwise, including when the member has no grace period. | [optional] 
 
 ## Methods
 
@@ -597,6 +598,31 @@ SetMfaGracePeriodExpiresAt sets MfaGracePeriodExpiresAt field to given value.
 `func (o *Member) HasMfaGracePeriodExpiresAt() bool`
 
 HasMfaGracePeriodExpiresAt returns a boolean if a field has been set.
+
+### GetMfaGracePeriodPending
+
+`func (o *Member) GetMfaGracePeriodPending() bool`
+
+GetMfaGracePeriodPending returns the MfaGracePeriodPending field if non-nil, zero value otherwise.
+
+### GetMfaGracePeriodPendingOk
+
+`func (o *Member) GetMfaGracePeriodPendingOk() (*bool, bool)`
+
+GetMfaGracePeriodPendingOk returns a tuple with the MfaGracePeriodPending field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMfaGracePeriodPending
+
+`func (o *Member) SetMfaGracePeriodPending(v bool)`
+
+SetMfaGracePeriodPending sets MfaGracePeriodPending field to given value.
+
+### HasMfaGracePeriodPending
+
+`func (o *Member) HasMfaGracePeriodPending() bool`
+
+HasMfaGracePeriodPending returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

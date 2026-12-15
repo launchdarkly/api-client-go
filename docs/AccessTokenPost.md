@@ -12,6 +12,7 @@ Name | Type | Description | Notes
 **ServiceToken** | Pointer to **bool** | Whether the token is a service token | [optional] 
 **DefaultApiVersion** | Pointer to **int32** | The default API version for this token | [optional] 
 **Expiry** | Pointer to **int64** |  | [optional] 
+**NeverExpires** | Pointer to **bool** | Set to true to create a token that does not expire, instead of one that gets the account&#39;s default expiry. Cannot be combined with expiry. Rejected when the account requires tokens of this type to expire. | [optional] 
 
 ## Methods
 
@@ -231,6 +232,31 @@ SetExpiry sets Expiry field to given value.
 `func (o *AccessTokenPost) HasExpiry() bool`
 
 HasExpiry returns a boolean if a field has been set.
+
+### GetNeverExpires
+
+`func (o *AccessTokenPost) GetNeverExpires() bool`
+
+GetNeverExpires returns the NeverExpires field if non-nil, zero value otherwise.
+
+### GetNeverExpiresOk
+
+`func (o *AccessTokenPost) GetNeverExpiresOk() (*bool, bool)`
+
+GetNeverExpiresOk returns a tuple with the NeverExpires field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNeverExpires
+
+`func (o *AccessTokenPost) SetNeverExpires(v bool)`
+
+SetNeverExpires sets NeverExpires field to given value.
+
+### HasNeverExpires
+
+`func (o *AccessTokenPost) HasNeverExpires() bool`
+
+HasNeverExpires returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
